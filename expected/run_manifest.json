@@ -1,0 +1,21 @@
+{
+  "workflow": "survival",
+  "title": "Time-to-event & survival",
+  "run_time_utc": "2026-09-03T00:00:00+00:00",
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "input": "examples\\input.csv",
+  "input_sha256": "2a04a41d970bb7cb8c8c2dccd53e01cb7c9c693b860608b2d422ad2bb2ec65d0",
+  "config": "config\\workflow.json",
+  "config_sha256": "fdf2f5aa4c9a27bbff57a3cfa505dc05bca08a7f881d61acf56eeb0de2c4a886",
+  "result": "expected\\results.csv",
+  "result_sha256": "8cf95b0539c87b5e3ab28ecfa5950186880b2401358b3b55e3a25074ad6047d4",
+  "row_count": 24,
+  "palette": {
+    "reference": "#1F77B4",
+    "active": "#D62728",
+    "positive": "#009E73",
+    "warning": "#D55E00",
+    "neutral": "#9AA5AA"
+  }
+}
